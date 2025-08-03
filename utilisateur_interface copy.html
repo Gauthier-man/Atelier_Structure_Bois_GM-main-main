@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard Utilisateur</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+      }
+      body {
+        display: flex;
+        min-height: 100vh;
+        background: #f9fafb;
+      }
+      .sidebar {
+        width: 240px;
+        background: #2563eb;
+        color: white;
+        padding: 2rem 1rem;
+      }
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-weight: 700;
+      }
+      .sidebar nav a {
+        display: block;
+        color: white;
+        text-decoration: none;
+        margin-bottom: 1.2rem;
+        font-weight: 600;
+        padding: 0.6rem 1rem;
+        border-radius: 0.4rem;
+        transition: background 0.3s ease;
+      }
+      .sidebar nav a:hover {
+        background: #1d4ed8;
+      }
+      .main {
+        flex: 1;
+        padding: 2rem;
+      }
+      .header {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        margin-bottom: 2rem;
+      }
+      .user-profile {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .user-profile img {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .user-profile div {
+        text-align: right;
+      }
+      .user-profile div strong {
+        display: block;
+        font-weight: 700;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+      }
+      .card {
+        background: white;
+        border-radius: 0.6rem;
+        padding: 1.5rem;
+        box-shadow: 0 4px 10px rgb(0 0 0 / 0.08);
+      }
+      .card h3 {
+        margin-bottom: 1rem;
+        font-weight: 700;
+      }
+      .card p {
+        font-size: 1.1rem;
+        margin-bottom: 0.7rem;
+      }
+      .btn-primary {
+        display: inline-block;
+        margin-top: 1rem;
+        background: #2563eb;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 0.4rem;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.3s ease;
+      }
+      .btn-primary:hover {
+        background: #1d4ed8;
+      }
+    </style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <h2>Mon Espace</h2>
+      <nav>
+        <a href="#">Tableau de bord</a>
+        <a href="suivi-demandes.html">Suivi des demandes</a>
+        <a href="#">Profil</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <div class="header">
+        <div class="user-profile">
+          <img src="https://via.placeholder.com/48" alt="Photo de profil utilisateur" />
+          <div>
+            <strong>Jean Dupont</strong>
+            <small style="color: #6b7280">jean.dupont@example.com</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Demandes en cours</h3>
+          <p>2 demandes en cours de traitement</p>
+          <a href="suivi-demandes.html" class="btn-primary">Voir le suivi</a>
+        </div>
+        <div class="card">
+          <h3>Dernière demande</h3>
+          <p>Projet Ossature Bois à Saint-Paul</p>
+          <p>Statut : En attente</p>
+          <a href="detail-projet.html?id=124" class="btn-primary">Voir détails</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

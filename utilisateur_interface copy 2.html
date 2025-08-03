@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profil Utilisateur</title>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f9fafb;
+        margin: 0;
+        padding: 2rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      h1 {
+        margin-bottom: 1.5rem;
+        color: #2563eb;
+      }
+      form {
+        background: white;
+        padding: 2rem;
+        border-radius: 0.6rem;
+        box-shadow: 0 6px 15px rgb(0 0 0 / 0.1);
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.4rem;
+        margin-top: 1rem;
+      }
+      input,
+      textarea {
+        width: 100%;
+        padding: 0.6rem 1rem;
+        font-size: 1rem;
+        border: 1.5px solid #d1d5db;
+        border-radius: 0.4rem;
+        transition: border-color 0.3s ease;
+      }
+      input:focus,
+      textarea:focus {
+        border-color: #2563eb;
+        outline: none;
+      }
+      textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+      button {
+        margin-top: 2rem;
+        background: #2563eb;
+        color: white;
+        padding: 0.7rem 1.5rem;
+        border: none;
+        border-radius: 0.5rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mon Profil</h1>
+    <form>
+      <label for="name">Nom complet</label>
+      <input type="text" id="name" name="name" value="Jean Dupont" required />
+
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="email" value="jean.dupont@example.com" required />
+
+      <label for="phone">Téléphone</label>
+      <input type="tel" id="phone" name="phone" value="0612345678" />
+
+      <label for="password">Mot de passe <small>(laisser vide pour ne pas changer)</small></label>
+      <input type="password" id="password" name="password" placeholder="••••••••" />
+
+      <label for="bio">À propos de vous</label>
+      <textarea id="bio" name="bio" placeholder="Quelques mots sur vous...">
+Passionné de construction ossature bois.</textarea
+      >
+
+      <button type="submit">Mettre à jour</button>
+    </form>
+  </body>
+</html>

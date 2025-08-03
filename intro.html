@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Charpentiers</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #1e1e1e;
+        color: white;
+      }
+
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px 10%;
+        background: linear-gradient(135deg, #3d5a40, #1e1e1e);
+      }
+
+      .hero-text {
+        max-width: 50%;
+      }
+
+      .hero-text h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+      }
+
+      .hero-text h2 {
+        font-size: 36px;
+        font-weight: 300;
+        color: #cccccc;
+        margin-bottom: 20px;
+      }
+
+      .hero-text ul {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 30px;
+      }
+
+      .hero-text ul li::before {
+        content: "✓";
+        color: #a3d9a5;
+        margin-right: 10px;
+      }
+
+      .hero-text ul li {
+        margin-bottom: 10px;
+      }
+
+      .btn {
+        background-color: #a3d9a5;
+        color: #1e1e1e;
+        padding: 12px 24px;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s ease;
+      }
+
+      .btn:hover {
+        background-color: #8dc88b;
+      }
+
+      .hero-img {
+        max-width: 40%;
+      }
+
+      .hero-img img {
+        width: 100%;
+        border-radius: 16px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .hero-text,
+        .hero-img {
+          max-width: 100%;
+        }
+
+        .hero-text h1 {
+          font-size: 36px;
+        }
+
+        .hero-text h2 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Construire en bois, bâtir durablement</h1>
+        <h2>Nous sommes Les Charpentiers de [Nom]</h2>
+        <ul>
+          <li>Conception & fabrication de charpentes bois</li>
+          <li>Ossature bois & extensions</li>
+          <li>Travail artisanal sur-mesure</li>
+          <li>Zones d’intervention : [Ville/Région]</li>
+        </ul>
+        <a href="#contact" class="btn">Demander un devis</a>
+      </div>
+      <div class="hero-img">
+        <img
+          src="https://images.unsplash.com/photo-1597001835364-f1b5e1745304?fit=crop&w=800&q=80"
+          alt="Charpentier à l’œuvre"
+        />
+      </div>
+    </section>
+  </body>
+</html>

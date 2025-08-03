@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suivi de vos demandes</title>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f4f6f8;
+        margin: 0;
+        padding: 2rem;
+      }
+      h1 {
+        margin-bottom: 1.5rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgb(0 0 0 / 0.06);
+      }
+      th,
+      td {
+        padding: 1rem;
+        border-bottom: 1px solid #e5e7eb;
+        text-align: left;
+      }
+      th {
+        background: #1f2937;
+        color: white;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      a.details-btn {
+        text-decoration: none;
+        background: #3b82f6;
+        color: white;
+        padding: 0.4rem 0.8rem;
+        border-radius: 0.4rem;
+        font-weight: 600;
+      }
+      a.details-btn:hover {
+        background: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Suivi de vos demandes de devis</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>ID Demande</th>
+          <th>Statut</th>
+          <th>Type de projet</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#124</td>
+          <td>En attente</td>
+          <td>Ossature Bois</td>
+          <td><a href="detail-projet.html?id=124" class="details-btn">Voir détails</a></td>
+        </tr>
+        <tr>
+          <td>#123</td>
+          <td>En cours</td>
+          <td>Charpente</td>
+          <td><a href="detail-projet.html?id=123" class="details-btn">Voir détails</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Les Charpentiers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #fff;
+        /* background-image: url("https://www.transparenttextures.com/patterns/cartographer.png");  */
+      }
+
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 8%;
+        flex-wrap: wrap;
+        max-width: 1300px;
+        margin: auto;
+      }
+
+      .hero-left {
+        flex: 1;
+        max-width: 600px;
+      }
+
+      .hero-left h1 {
+        font-family: "Prompt", sans-serif;
+        font-size: 44px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #000;
+      }
+
+      .hero-left h1 span {
+        color: #b1cb3b;
+      }
+
+      .underline {
+        display: inline-block;
+        width: 400px;
+        height: 91px;
+        background-image: url("underline.png");
+        background-size: cover;
+        margin-bottom: 20px;
+      }
+
+      .hero-left ul {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 30px;
+      }
+
+      .hero-left ul li {
+        margin-bottom: 12px;
+        font-size: 16px;
+        color: #333;
+        display: flex;
+        align-items: center;
+      }
+
+      .hero-left ul li::before {
+        content: "✔️";
+        margin-right: 10px;
+        color: #67c86e;
+      }
+
+      .btn {
+        background-color: #b1cb3b;
+        color: #fff;
+        font-weight: bold;
+        border: none;
+        padding: 14px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: background 0.3s ease;
+      }
+
+      .btn:hover {
+        background-color: #9db734;
+      }
+
+      .hero-right {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        position: relative;
+        margin-top: 30px;
+      }
+
+      .image-container {
+        position: relative; /* important pour que les enfants en position absolute se basent sur ce conteneur */
+        background: linear-gradient(45deg, rgba(145, 161, 130, 0.8), rgba(145, 161, 130, 0.8)), url("y.jpeg");
+        border-radius: 5px;
+        padding: 100px;
+        width: 400px;
+        height: 350px;
+      }
+
+      /* Image en position absolue à gauche, centrée verticalement */
+      .image-left {
+        position: absolute;
+        left: -214px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 447px;
+        height: 300px;
+        border-radius: 8px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        object-fit: cover;
+      }
+
+      /* Image en bas à droite */
+      .image-bottom-right {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        width: 221px;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        object-fit: cover;
+      }
+
+      .image-container img {
+        /* width: 180px; */
+        /* height: auto; */
+        border-radius: 8px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        object-fit: cover;
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .hero-right {
+          margin-top: 40px;
+        }
+
+        .image-container {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>CONSTRUIRE EN BOIS,<br /><span>BÂTIR</span><br />DURABLEMENT</h1>
+        <div class="underline"></div>
+        <ul>
+          <li>Conception & fabrication de charpentes bois</li>
+          <li>Ossature bois & extensions</li>
+          <li>Travail artisanal sur-mesure</li>
+          <li>Zones d’intervention : [Ville/Région]</li>
+        </ul>
+        <a href="#contact" class="btn">Demander un devis</a>
+      </div>
+      <div class="hero-right">
+        <div class="image-container">
+          <img class="image-left" src="WhatsApp Image 2025-07-29 at 08.42.11.jpeg" alt="Charpente 1" />
+          <img class="image-bottom-right" src="WhatsApp Image 2025-07-29 at 08.42.11(1).jpeg" alt="Charpente 2" />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

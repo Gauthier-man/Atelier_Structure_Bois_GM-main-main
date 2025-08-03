@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les Charpentiers – Présentation des dirigeants</title>
+  <style>
+    /* Base styles */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #e1eada;
+      color: #16200f;
+      line-height: 1.6;
+    }
+
+    .team-section {
+      padding: 60px 20px;
+      background-color: #e1eada;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .text-column {
+      flex: 1 1 500px;
+    }
+
+    .text-column h2 {
+      font-size: 28px;
+      color: #132204;
+      margin-bottom: 10px;
+    }
+
+    .text-column h3 {
+      font-size: 22px;
+      color: #4e822f;
+      margin-bottom: 20px;
+    }
+
+    .text-column p {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .image-column {
+      flex: 1 1 400px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .team-image {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      object-fit: cover;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .image-column {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .team-image {
+        max-width: 48%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="team-section">
+    <div class="container">
+      <div class="text-column">
+        <h2>👷‍♂️ Rencontre avec nos dirigeants</h2>
+        <h3>Trois charpentiers, une même vision du bois</h3>
+        <p><strong>Vincent, Kévin et Hajatiana</strong> partagent bien plus qu’un métier : une passion commune pour la <strong>construction bois</strong>, un <strong>savoir-faire artisanal transmis</strong> et une volonté profonde de bâtir avec <strong>sens, respect et engagement</strong>.</p>
+        <p>Avec plus de <strong>30 ans d’expérience cumulée</strong>, ils ont chacun enrichi leur parcours au contact de techniques et de cultures variées, en France comme à l’international. Cette richesse forge aujourd’hui l’identité de <strong>Les Charpentiers</strong>, où tradition et innovation se rencontrent dans chaque projet.</p>
+      </div>
+      <div class="image-column">
+        <img src="vincent Laupie.jpg" alt="Vincent et Kévin" class="team-image">
+        <img src="h.raharijao.png" alt="Hajatiana en atelier" class="team-image">
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

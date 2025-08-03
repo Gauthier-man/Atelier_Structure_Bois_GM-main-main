@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fcf5e7;
+    color: #8c4946;
+  }
+  .container {
+    max-width: 600px;
+    margin: 60px auto;
+    background: white;
+    padding: 40px 60px;
+    box-sizing: border-box;
+  }
+  h1 {
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  p.subtitle {
+    font-weight: 400;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: black;
+  }
+  form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+  }
+  label {
+    font-size: 12px;
+    color: #333;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="password"] {
+    grid-column: span 2;
+    background-color: #f7f9ff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #666;
+  }
+  /* input[name="prenom"],
+  input[name="nom"] {
+    grid-column: span 1;
+  } */
+  input::placeholder {
+    color: #c4c9d3;
+  }
+  button {
+    grid-column: span 2;
+    background-color: #2a2a2a;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 0;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #444;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+    color: #777;
+  }
+  .footer a {
+    color: #b04f4f;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .footer a:hover {
+    text-decoration: underline;
+  }
